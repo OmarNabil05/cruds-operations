@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Crud</title>
+
+
+</head>
+
+<body class="bg-zinc-800 text-white">
+    <div class="parent w-full flex-col flex items-center justify-center gap-14 mt-5 ">
+<div class="border px-9 py-8 w-auto rounded-xl border-green-700 bg-zinc-900">
+            <div class="text w-full    flex-col">
+            <h1 class="text-white mb-2 sm:text-2xl  md:text-5xl font-bold text-center transition-all duration-300">CRUD </h1>
+            <h3 class=" text-center md:text-lg mb-2  text-gray-400 transition-all duration-300">product managment system</h3>
+        </div>
+
+        <div class="inputs flex flex-col justify-center items-center  gap-3">
+            <input type="text "
+                class="rounded h-8 bg-zinc-800  border text-center sm:w-48 md:w-[576px] lg:w-[900px] transition-all duration-300"
+                placeholder="category" id="category">
+            <input type="text "
+                class="rounded h-8 bg-zinc-800  border text-center sm:w-48 md:w-[576px] lg:w-[900px] transition-all duration-300"
+                placeholder="product" id="product">
+            <div class="grop-2 flex flex-col md:flex-row gap-2 md:gap-0 ">
+                <input type="number " onkeyup="getTotal()"
+                    class="rounded h-8 bg-zinc-800  border text-center  sm:w-48 lg:w-[300px] transition-all duration-300 "
+                    placeholder="quantity" id="quantity">
+                <input type="number " onkeyup="getTotal()"
+                    class="rounded h-8 bg-zinc-800  border text-center sm:w-48 lg:w-[300px] transition-all duration-300"
+                    placeholder="price" id="price">
+                <input type="text" readonly
+                    class="rounded h-8 bg-zinc-800  border text-center sm:w-48 lg:w-[300px] transition-all duration-300 placeholder:text-green-500"
+                    placeholder="total" id="total">
+
+
+            </div>
+            <button type="button" id="add"
+                class="sm:w-48 md:w-[576px] lg:w-[900px] rounded-md cursor-pointer text-white hover:text-green-700 text-base tracking-wider font-medium border-2 outline-0 border-green-700 bg-green-700 hover:bg-transparent transition-all duration-300">add</button>
+
+            <div
+                class="flex px-4 py-1 rounded-md border-2 border-green-700 sm:w-48 md:w-[576px] lg:w-[900px] transition-all duration-300  ">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192.904 192.904" width="16px"
+                    class="fill-gray-600 mr-3 rotate-90">
+                    <path
+                        d="m190.707 180.101-47.078-47.077c11.702-14.072 18.752-32.142 18.752-51.831C162.381 36.423 125.959 0 81.191 0 36.422 0 0 36.423 0 81.193c0 44.767 36.422 81.187 81.191 81.187 19.688 0 37.759-7.049 51.831-18.751l47.079 47.078a7.474 7.474 0 0 0 5.303 2.197 7.498 7.498 0 0 0 5.303-12.803zM15 81.193C15 44.694 44.693 15 81.191 15c36.497 0 66.189 29.694 66.189 66.193 0 36.496-29.692 66.187-66.189 66.187C44.693 147.38 15 117.689 15 81.193z">
+                    </path>
+                </svg>
+                <input type="text" placeholder="Search Something..." id="Search" 
+                    class="w-full outline-none bg-transparent text-gray-600 text-sm" />
+            </div>
+        </div>
+</div>
+        <table class="w-full ">
+            <thead class="whitespace-nowrap">
+                <tr class="border border-green-700 ">
+                    <th class="w-12 text-center text-white"> <span
+                            class="sm:text-xs md:text-sm lg:text-lg transition-all duration-300 ">id</span> </th>
+                    <th class="w-12 text-center text-sm md:font-medium text-white"> <span
+                            class=" md:text-sm lg:text-lg transition-all duration-300 ">cartegory</span> </th>
+                    <th class="w-12 text-center text-sm md:font-medium text-white"> <span
+                            class=" md:text-sm lg:text-lg transition-all duration-300 ">product</span> </th>
+                    <th class="w-12 text-center text-sm md:font-medium text-white"> <span
+                            class=" md:text-sm lg:text-lg transition-all duration-300 ">quantity</span> </th>
+                    <th class="w-12 text-center text-sm md:font-medium text-white"> <span
+                            class=" md:text-sm lg:text-lg transition-all duration-300 ">price</span> </th>
+                  
+                    <th class="w-12 text-center text-sm md:font-medium text-white"> <span
+                            class=" md:text-sm lg:text-lg transition-all duration-300 ">edit|delete</span> </th>
+
+
+
+
+                </tr>
+            </thead>
+
+            <tbody class="">
+
+
+            </tbody>
+        </table>
+    </div>
+
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
